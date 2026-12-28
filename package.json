@@ -1,0 +1,68 @@
+{
+  "name": "conveythis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Add the ConveyThis website translation widget to React, Next.js, Vue or any JavaScript app in one line.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./react": {
+      "types": "./react.d.ts",
+      "default": "./react.js"
+    },
+    "./vue": {
+      "types": "./vue.d.ts",
+      "default": "./vue.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "react.js",
+    "react.d.ts",
+    "vue.js",
+    "vue.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": ">=16.8",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "translation",
+    "website translation",
+    "localization",
+    "i18n",
+    "multilingual",
+    "language switcher",
+    "react",
+    "nextjs",
+    "vue",
+    "conveythis"
+  ],
+  "homepage": "https://www.conveythis.com/",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kristkor/conveythis-js.git"
+  },
+  "bugs": "https://github.com/kristkor/conveythis-js/issues"
+}
